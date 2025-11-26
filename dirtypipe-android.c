@@ -223,6 +223,10 @@ int main(int argc, char **argv)
 				fprintf(stderr, "Unsupported version: Product=%s Fingerprint=%s\n", product, fingerprint);
 				return EXIT_FAILURE;
 			}
+		} else if(strcmp(product, "NE2211") == 0){
+			printf("Detected OnePlus 10 Pro (NE2211)\n");
+			stage2_param_libname = "/vendor/lib64/android.hardware.audio.common@2.0-util.so";
+			printf("Using default target library for NE2211: %s\n", stage2_param_libname);
 		}else{
 			fprintf(stderr, "Unsupported product: Product=%s Fingerprint=%s\n", product, fingerprint);
 			return EXIT_FAILURE;
